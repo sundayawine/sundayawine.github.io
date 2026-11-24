@@ -43,3 +43,12 @@
 @media(max-width:1120px){.nav{gap:10px}.nav>a{font-size:10.5px}.nav>a.nav-cv{padding:8px 9px}}
 @media(max-width:1080px){.nav>a.nav-cv{font-size:15px;padding:12px 15px;text-align:center;margin-top:4px}.nav>a.nav-contact{margin-top:5px}}
 @media(max-width:600px){.skills-grid{grid-template-columns:1fr;gap:8px}.cv-toolbar{flex-direction:column;align-items:start}.cv-toolbar .button{width:100%}.cv-frame{height:70vh;min-height:480px}}
+
+/* V4: more visible professional links and real profile photo treatment. */
+.hero-social-panel{margin-top:30px;max-width:640px;padding:18px 20px;border:1px solid var(--line);border-radius:4px;background:var(--paper-2);box-shadow:0 12px 30px rgba(18,32,24,.05)}
+.hero-social-title{margin:0 0 14px;font:600 11px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-strong)}
+.hero-social{display:flex;flex-wrap:wrap;gap:12px;margin-top:0}
+.hero-social-link{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--accent-strong)!important;font-size:12px;font-weight:700;letter-spacing:.01em;transition:transform .18s,background .18s,border-color .18s,box-shadow .18s}
+.hero-social-link:hover{transform:translateY(-2px);background:#fff;border-color:#bac7b9;box-shadow:0 8px 20px rgba(18,32,24,.08)}
+.portrait-shell img{object-position:center 24%}
+@media(max-width:600px){.hero-social-panel{margin-top:24px;padding:15px 16px}.hero-social{gap:10px}.hero-social-link{width:100%;justify-content:flex-start;padding:11px 14px}}
