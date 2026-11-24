@@ -1,0 +1,492 @@
+{
+  "profile": {
+    "name": "Sunday Awine",
+    "publication_name": "Sunday J. Awine",
+    "role": "Graduate Research Assistant · Cloud Systems & Machine Learning",
+    "headline": "Learning-based scheduling and resource management for cloud and distributed computing.",
+    "intro": "I am an M.S. student in Cybersecurity at Florida A&M University, researching reinforcement learning, cloud systems, and secure cloud-native computing. I design and evaluate adaptive resource-management methods using Python, PyTorch, Kubernetes, and Apache Flink, with an emphasis on performance, reliability, and resource efficiency.",
+    "institution": "Florida A&M University",
+    "location": "Tallahassee, Florida",
+    "email": "Sunday1.awine@famu.edu",
+    "github": "https://github.com/a-wine",
+    "linkedin": "https://www.linkedin.com/in/sunday-awine-38b81b1a6/",
+    "scholar": "https://scholar.google.com/citations?user=dgBTi2cAAAAJ&hl=en&oi=ao",
+    "orcid": "https://orcid.org/0009-0001-4617-2559",
+    "photo": "assets/profile.jpg",
+    "cv": "files/Sunday_Awine_Resume.pdf",
+    "research_interests": [
+      "Distributed systems",
+      "Cloud resource scheduling",
+      "Deep reinforcement learning",
+      "Cloud-native infrastructure",
+      "Edge and sustainable computing",
+      "Cybersecurity"
+    ],
+    "education": [
+      {
+        "degree": "M.S. in Cybersecurity",
+        "school": "Florida A&M University",
+        "years": "Expected May 2027",
+        "detail": "Graduate research in reinforcement learning, cloud resource scheduling, and secure cloud-native systems."
+      },
+      {
+        "degree": "B.S. in Computer Science",
+        "school": "Florida A&M University",
+        "years": "May 2025",
+        "detail": "GPA 3.7 / 4.0 · Summa Cum Laude · Dean’s List · Honor Roll"
+      }
+    ],
+    "experience": [
+      {
+        "role": "Graduate Research Assistant — Cloud Systems and Machine Learning",
+        "organization": "Florida A&M University",
+        "period": "Aug 2025 – present",
+        "summary": "Developed topology-aware hierarchical multi-agent reinforcement learning methods for cloud-native resource allocation; implemented PPO-based scheduling agents and evaluated them using PyTorch, Kubernetes, Docker, and Apache Flink."
+      },
+      {
+        "role": "Student Mathematics Tutor",
+        "organization": "Florida A&M University",
+        "period": "Sep 2022 – Dec 2025",
+        "summary": "Tutored undergraduate students in algebra, calculus, and problem-solving techniques through individualized instruction."
+      },
+      {
+        "role": "External Reviewer / Sub-reviewer",
+        "organization": "IEEE WF-PST 2026",
+        "period": "2026",
+        "summary": "Reviewed three submitted manuscripts, assessing methodology, technical quality, clarity, and contribution."
+      },
+      {
+        "role": "Peer Reviewer",
+        "organization": "NETSER 2026",
+        "period": "2026",
+        "summary": "Reviewed research contributions in information-centric networking, focusing on rigor, novelty, and experimental validation."
+      }
+    ],
+    "skills": [
+      {
+        "category": "Programming",
+        "items": [
+          "Python",
+          "C++",
+          "Java",
+          "SQL",
+          "Bash",
+          "LaTeX"
+        ]
+      },
+      {
+        "category": "Machine learning",
+        "items": [
+          "PyTorch",
+          "Stable-Baselines3",
+          "Deep reinforcement learning",
+          "Multi-agent RL",
+          "Graph neural networks"
+        ]
+      },
+      {
+        "category": "Cloud and systems",
+        "items": [
+          "Kubernetes",
+          "Docker",
+          "Apache Flink",
+          "Linux",
+          "Ray",
+          "CloudSim Plus"
+        ]
+      },
+      {
+        "category": "Security",
+        "items": [
+          "Post-quantum cryptography",
+          "ML-KEM",
+          "OpenSSL",
+          "Digital forensics",
+          "Threat detection"
+        ]
+      },
+      {
+        "category": "Research methods",
+        "items": [
+          "Experimental design",
+          "Statistical analysis",
+          "Git",
+          "Technical writing"
+        ]
+      }
+    ],
+    "certifications": [
+      {
+        "name": "Google Cybersecurity Professional Certificate",
+        "date": "July 2025"
+      }
+    ],
+    "honors": [
+      {
+        "name": "NSF Student Travel Grant — IEEE ICC 2026",
+        "detail": "Selected among 16 recipients from 42 applicants."
+      },
+      {
+        "name": "Google Scholarship Award",
+        "detail": "2024"
+      },
+      {
+        "name": "Dean’s List and Honor Roll",
+        "detail": "Florida A&M University"
+      },
+      {
+        "name": "Tau Sigma Honor Society Certificate",
+        "detail": "2023"
+      }
+    ]
+  },
+  "publications": [
+    {
+      "id": "cloud-tamarl",
+      "title": "Topology-Aware Multi-Agent Reinforcement Learning for Efficient Resource Allocation in Cloud-Native Stream Processing",
+      "authors": "Sunday J. Awine, Jinwei Liu",
+      "venue": "IEEE International Conference on Cloud Computing (CLOUD)",
+      "year": 2026,
+      "status": "Published",
+      "topic": "Cloud Systems",
+      "summary": "A topology-aware multi-agent reinforcement-learning approach to resource placement in Apache Flink and Kubernetes environments.",
+      "url": "https://doi.org/10.1109/CLOUD72782.2026.00027",
+      "pdf": "https://jinweiliucu.github.io/files/articles/IEEECLOUD2026TAMARL.pdf",
+      "featured": true
+    },
+    {
+      "id": "icccbda-scheduling",
+      "title": "Online Uncertainty-Aware Hierarchical Scheduling for Heterogeneous Cloud Workloads Using Deep Reinforcement Learning",
+      "authors": "Sunday J. Awine, Jinwei Liu",
+      "venue": "IEEE International Conference on Cloud Computing and Big Data Analytics (ICCCBDA)",
+      "year": 2026,
+      "status": "Published",
+      "topic": "Cloud Systems",
+      "summary": "Hierarchical scheduling of heterogeneous cloud workloads using deep reinforcement learning.",
+      "url": "https://jinweiliucu.github.io/files/articles/ICCCBDA2026.pdf",
+      "featured": true
+    },
+    {
+      "id": "icc-stream",
+      "title": "Online Adaptive Resource Allocation for Dynamic Stream Processing in Cloud Environments using Deep Reinforcement Learning",
+      "authors": "Jinwei Liu, Sunday J. Awine, Rui Gong",
+      "venue": "IEEE International Conference on Communications (ICC)",
+      "year": 2026,
+      "status": "Published",
+      "topic": "Cloud Systems",
+      "summary": "Adaptive resource allocation for dynamic stream-processing workloads.",
+      "url": "https://jinweiliucu.github.io/files/articles/IEEEICC2016H-MADRL.pdf",
+      "featured": true
+    },
+    {
+      "id": "acmse-pqc",
+      "title": "Bridging Theory and Practice via PQC Hands-On Laboratories in Cybersecurity Education",
+      "authors": "Sunday J. Awine, Hongmei Chi",
+      "venue": "ACM Southeast Conference (ACMSE)",
+      "year": 2026,
+      "status": "Published",
+      "topic": "Security",
+      "summary": "Hands-on labs covering post-quantum cryptographic concepts and practice.",
+      "url": "https://doi.org/10.1145/3746467.3801529",
+      "featured": true
+    },
+    {
+      "id": "icaibd-ocr-forensics",
+      "title": "Enhancing Text Extraction from Thumbnail Images via Synthetic Data: Benchmarking Machine Learning Techniques in Digital Forensics Settings",
+      "authors": "Sunday Awine, W. Xu, Hongmei Chi",
+      "venue": "International Conference on Artificial Intelligence and Big Data (ICAIBD)",
+      "year": 2026,
+      "status": "Published",
+      "topic": "Security",
+      "summary": "Benchmarks text extraction and machine-learning techniques for low-resolution thumbnail evidence in digital forensics.",
+      "url": "",
+      "featured": false
+    },
+    {
+      "id": "icpads-rl",
+      "title": "An Online Deep Reinforcement Learning Approach to Dynamic Heterogeneous Cloud-Based Cluster Scheduling",
+      "authors": "Sunday Awine, Jinwei Liu",
+      "venue": "IEEE International Conference on Parallel and Distributed Systems (ICPADS)",
+      "year": 2026,
+      "status": "Accepted",
+      "topic": "Cloud Systems",
+      "summary": "Online scheduling in heterogeneous cloud-based clusters. The proceedings paper link will be added once available.",
+      "url": "",
+      "program": "https://www.cloud-conf.net/icpads2026/program.html",
+      "featured": false
+    },
+    {
+      "id": "bigdata-eaccs",
+      "title": "EACCS: Energy-Aware Collective Communication as a Service for Sustainable Multi-Tenant GPU Clusters",
+      "authors": "Sunday Awine, Jinwei Liu",
+      "venue": "IEEE International Conference on Big Data (BigData)",
+      "year": 2026,
+      "status": "Accepted",
+      "topic": "AI Infrastructure",
+      "summary": "Energy-aware control of GPU collective communication in shared clusters.",
+      "url": "",
+      "program": "https://jinweiliucu.github.io/publications/",
+      "featured": false
+    },
+    {
+      "id": "bigdata-safelattice",
+      "title": "SafeLattice: Safety-Shielded Deep Reinforcement Learning for Cost-Efficient LWE Parameter Selection",
+      "authors": "Sunday Awine, Jinwei Liu",
+      "venue": "IEEE BigData 2026 — Special Session on Intelligent Data Mining",
+      "year": 2026,
+      "status": "Accepted · Regular paper (oral)",
+      "topic": "Security",
+      "summary": "Safety-shielded learning for lattice-cryptography parameter selection. A public paper link can be added when available.",
+      "url": "",
+      "featured": false
+    },
+    {
+      "id": "dt4hs-digitaltwins",
+      "title": "Adaptive Scheduling of Digital Twin Workloads Using Topology-Aware Reinforcement Learning in High-Performance Computing",
+      "authors": "Sunday Awine, Jinwei Liu, R. A. Alo, Y. J. Parra Bautista",
+      "venue": "Digital Twins for Health Symposium (DT4HS)",
+      "year": 2026,
+      "status": "Poster",
+      "topic": "AI Infrastructure",
+      "summary": "A research poster on topology-aware scheduling for digital-twin workloads.",
+      "url": "",
+      "featured": false
+    }
+  ],
+  "projects": [
+    {
+      "slug": "tamarl",
+      "name": "TAMARL",
+      "subtitle": "Topology-aware multi-agent scheduling for stream processing",
+      "category": "Distributed Systems",
+      "status": "Published research",
+      "year": 2026,
+      "featured": true,
+      "theme": "sage",
+      "technologies": [
+        "Kubernetes",
+        "Apache Flink",
+        "Multi-agent RL",
+        "Python"
+      ],
+      "summary": "Understanding the topology and data-flow dependencies of cloud-native stream processing, rather than treating scheduling as independent CPU allocations.",
+      "challenge": "Stream-processing DAGs are sensitive to network locality, task dependencies, and backpressure. Static schedulers can place related operators far apart.",
+      "approach": "A topology-aware state representation and coordinated multi-agent scheduling guide placement decisions within a Kubernetes and Apache Flink stack.",
+      "outcome": "Published at IEEE CLOUD 2026. The linked paper contains the complete methodology and evaluation.",
+      "paper_id": "cloud-tamarl",
+      "repo": ""
+    },
+    {
+      "slug": "hierarchical-scheduling",
+      "name": "Adaptive Cloud Scheduling",
+      "subtitle": "Deep reinforcement learning for heterogeneous workloads",
+      "category": "Cloud Computing",
+      "status": "Published research",
+      "year": 2026,
+      "featured": true,
+      "theme": "sand",
+      "technologies": [
+        "Deep RL",
+        "Resource orchestration",
+        "Scheduling",
+        "Cloud"
+      ],
+      "summary": "Resource allocation that adapts to non-stationary cloud workloads, infrastructure differences, and changing system constraints.",
+      "challenge": "Scheduling decisions must balance multiple performance goals while demand changes and compute nodes have different capacities.",
+      "approach": "Learning-based hierarchical and online scheduling policies for heterogeneous cloud environments.",
+      "outcome": "Related results appear in IEEE ICC 2026 and IEEE ICCCBDA 2026.",
+      "paper_id": "icccbda-scheduling",
+      "repo": ""
+    },
+    {
+      "slug": "eaccs",
+      "name": "EACCS",
+      "subtitle": "Energy-aware collective communication as a service",
+      "category": "AI Infrastructure",
+      "status": "Accepted research",
+      "year": 2026,
+      "featured": true,
+      "theme": "blue",
+      "technologies": [
+        "GPU clusters",
+        "NCCL",
+        "DVFS",
+        "Distributed training"
+      ],
+      "summary": "Exploring ways to reduce communication energy in shared GPU clusters while protecting training throughput and service objectives.",
+      "challenge": "Collective communication demands high bandwidth, but peak GPU power is not always necessary to deliver it.",
+      "approach": "A service-oriented controller coordinates power and collective-communication decisions across distributed GPU workloads.",
+      "outcome": "Accepted at IEEE BigData 2026; the public paper will be linked when available.",
+      "paper_id": "bigdata-eaccs",
+      "repo": ""
+    },
+    {
+      "slug": "topofusion",
+      "name": "TopoFusion",
+      "subtitle": "Topology-aware distributed vector search",
+      "category": "Distributed Systems",
+      "status": "Research prototype",
+      "year": 2026,
+      "featured": true,
+      "theme": "lilac",
+      "technologies": [
+        "Qdrant",
+        "Vector search",
+        "HNSW",
+        "Distributed systems"
+      ],
+      "summary": "Investigating operator placement and routing decisions for distributed vector and hybrid search across heterogeneous peers.",
+      "challenge": "Distributed retrieval can pay unnecessary network and coordination costs when placement decisions ignore physical topology.",
+      "approach": "A topology-informed scheduling and routing prototype evaluated on a multi-peer vector-search setup.",
+      "outcome": "Ongoing research; public results and source code will be added when ready.",
+      "paper_id": "",
+      "repo": ""
+    },
+    {
+      "slug": "pqc-benchmark-platform",
+      "name": "PQC Benchmarking Platform",
+      "subtitle": "Interactive ML-KEM and classical cryptography comparisons",
+      "category": "Security",
+      "status": "Software project",
+      "year": 2026,
+      "featured": true,
+      "theme": "rose",
+      "technologies": [
+        "Django",
+        "Python",
+        "ML-KEM",
+        "Chart.js",
+        "RSA"
+      ],
+      "summary": "A full-stack teaching and benchmarking application for exploring lattice-based cryptography alongside legacy algorithms.",
+      "challenge": "Post-quantum primitives are difficult to understand from specifications alone, especially their practical performance characteristics.",
+      "approach": "Built a Django-based interface with Python cryptographic libraries (kyber-py and rsa) and live Chart.js execution-latency visualizations.",
+      "outcome": "Implements hands-on exploration of the FIPS 203 ML-KEM lifecycle and side-by-side cryptography benchmarks.",
+      "paper_id": "acmse-pqc",
+      "repo": ""
+    },
+    {
+      "slug": "pqc-labs",
+      "name": "PQC Hands-On Labs",
+      "subtitle": "Making post-quantum cryptography tangible",
+      "category": "Security",
+      "status": "Published research",
+      "year": 2026,
+      "featured": false,
+      "theme": "rose",
+      "technologies": [
+        "ML-KEM",
+        "Lattice cryptography",
+        "Python",
+        "Education"
+      ],
+      "summary": "Practical laboratory exercises that connect post-quantum cryptographic theory with observable experiments.",
+      "challenge": "Security education can remain abstract when students do not see the computational effects of cryptographic choices.",
+      "approach": "Hands-on laboratories around lattice-based algorithms, hybrid exchanges, and quantum-relevant attack models.",
+      "outcome": "Published in ACMSE 2026.",
+      "paper_id": "acmse-pqc",
+      "repo": ""
+    },
+    {
+      "slug": "sightline",
+      "name": "SIGHTLINE",
+      "subtitle": "Deadline-aware streaming video analytics",
+      "category": "AI Infrastructure",
+      "status": "Research prototype",
+      "year": 2026,
+      "featured": false,
+      "theme": "sage",
+      "technologies": [
+        "Kubernetes",
+        "Computer vision",
+        "YOLO",
+        "Streaming"
+      ],
+      "summary": "A prototype for managing video inference quality and latency under dynamic multi-stream demand.",
+      "challenge": "Streaming inference needs stable deadlines even when the number of active video sources and available compute fluctuate.",
+      "approach": "Study policy-driven model selection and worker transitions under deadline constraints.",
+      "outcome": "Prototype and ongoing evaluation; no public paper link is asserted.",
+      "paper_id": "",
+      "repo": ""
+    }
+  ],
+  "achievements": [
+    {
+      "date": "2026-11",
+      "type": "Research",
+      "title": "IEEE ICPADS 2026 paper accepted",
+      "description": "Coauthored work on online deep reinforcement learning for heterogeneous cluster scheduling.",
+      "url": "https://www.cloud-conf.net/icpads2026/program.html"
+    },
+    {
+      "date": "2026-11",
+      "type": "Research",
+      "title": "EACCS accepted at IEEE BigData 2026",
+      "description": "Research on energy-aware collective communication in multi-tenant GPU clusters.",
+      "url": "https://jinweiliucu.github.io/publications/"
+    },
+    {
+      "date": "2026-11",
+      "type": "Research",
+      "title": "SafeLattice accepted at IEEE BigData 2026",
+      "description": "Accepted for an oral presentation in the Intelligent Data Mining special session.",
+      "url": ""
+    },
+    {
+      "date": "2026-07",
+      "type": "Research",
+      "title": "Published at IEEE CLOUD 2026",
+      "description": "Topology-aware multi-agent reinforcement learning for cloud-native stream processing.",
+      "url": "https://doi.org/10.1109/CLOUD72782.2026.00027"
+    },
+    {
+      "date": "2026-04",
+      "type": "Award",
+      "title": "NSF Student Travel Grant",
+      "description": "Received travel support associated with IEEE ICC 2026.",
+      "url": "https://jinweiliucu.github.io/people/"
+    },
+    {
+      "date": "2026-04",
+      "type": "Research",
+      "title": "Presented at ACM Southeast Conference",
+      "description": "Post-quantum cryptography hands-on laboratories in cybersecurity education.",
+      "url": "https://doi.org/10.1145/3746467.3801529"
+    },
+    {
+      "date": "2025-05",
+      "type": "Education",
+      "title": "B.S. in Computer Science, Summa Cum Laude",
+      "description": "Graduated from Florida A&M University with a 3.7 / 4.0 GPA.",
+      "url": ""
+    },
+    {
+      "date": "2024-01",
+      "type": "Award",
+      "title": "Google Scholarship",
+      "description": "Scholarship recognition documented by the research group.",
+      "url": "https://jinweiliucu.github.io/people/"
+    },
+    {
+      "date": "2026-11",
+      "type": "Service",
+      "title": "Reviewer for NETSER 2026",
+      "description": "Reviewed research contributions in information-centric networking.",
+      "url": ""
+    },
+    {
+      "date": "2025-07",
+      "type": "Education",
+      "title": "Google Cybersecurity Professional Certificate",
+      "description": "Completed the Google Cybersecurity Professional Certificate.",
+      "url": ""
+    },
+    {
+      "date": "2023",
+      "type": "Award",
+      "title": "Tau Sigma Honor Society Certificate",
+      "description": "Received Tau Sigma Honor Society recognition.",
+      "url": ""
+    }
+  ]
+}
