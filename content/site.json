@@ -129,6 +129,10 @@
     ],
     "honors": [
       {
+        "name": "IEEE BigData 2026 Student Travel Award",
+        "detail": "Selected through a competitive application process."
+      },
+      {
         "name": "NSF Student Travel Grant — IEEE ICC 2026",
         "detail": "Selected among 16 recipients from 42 applicants."
       },
@@ -417,6 +421,20 @@
     }
   ],
   "achievements": [
+    {
+      "date": "2026-11",
+      "type": "Service",
+      "title": "Co-reviewer for AREdu 2026",
+      "description": "Contributed to academic peer review for the 9th International Workshop on Augmented Reality in Education (AREdu 2026).",
+      "url": ""
+    },
+    {
+      "date": "2026-11",
+      "type": "Award",
+      "title": "IEEE BigData 2026 Student Travel Award",
+      "description": "Selected to receive the Student Travel Award for participation in the 2026 IEEE International Conference on Big Data, where two co-authored research papers were accepted.",
+      "url": ""
+    },
     {
       "date": "2026-11",
       "type": "Research",
